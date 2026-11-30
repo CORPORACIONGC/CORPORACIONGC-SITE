@@ -1,6 +1,6 @@
 /* Figuras de la guía sobre el presupuesto 2027 y la consulta a la Sala
    Constitucional. Mismo lenguaje editorial que las demás guías (.gc-fig de
-   app/globals.css). Fechas cotejadas el 19-11-2026: trámite del expediente
+   app/globals.css). Fechas cotejadas el 19-11-2026 y actualizadas el 30-11-2026: trámite del expediente
    legislativo 25.754 según el SIL y la prensa; plazos según la Constitución
    (art. 178), el Reglamento de la Asamblea (arts. 204 y 205) y la Ley de la
    Jurisdicción Constitucional (arts. 96 a 101). */
@@ -37,8 +37,10 @@ const PASOS: { quien: string; que: string; plazo: string; hl?: boolean }[] = [
   { quien: "Sala Constitucional", que: "Dos resoluciones ordenan no discutir ni votar el segundo debate antes del 29 de noviembre.", plazo: "9 de noviembre" },
   { quien: "Sala Constitucional", que: "Votos 2026-045630 y 2026-045631: vicios de procedimiento en las normas 9 a 12 del Poder Judicial y en la moción 16 que rebajó el FEES. Ordena eliminarlas; si no, se tienen por excluidas.", plazo: "20 de noviembre · LJC, art. 101", hl: true },
   { quien: "Plenario", que: "Lee la opinión consultiva y envía el expediente a la Comisión de Consultas de Constitucionalidad.", plazo: "24 de noviembre · Reglamento, art. 146" },
-  { quien: "Plenario", que: "Último día para el segundo debate. Se sesiona aunque sea domingo; si a las 23:30 no ha terminado la discusión, se vota sin más.", plazo: "29 de noviembre · Reglamento, art. 205.3", hl: true },
-  { quien: "Constitución", que: "La ley de presupuesto debe estar definitivamente aprobada antes de esta fecha.", plazo: "30 de noviembre · art. 178" },
+  { quien: "Plenario", que: "Aprueba por 54 votos la moción que elimina las normas 9 a 12 y restituye el FEES, y luego rechaza el proyecto en segundo debate por 38 votos contra 15, según la prensa.", plazo: "29 de noviembre · Reglamento, art. 205.3", hl: true },
+  { quien: "Constitución", que: "La ley de presupuesto debía estar definitivamente aprobada antes de esta fecha. No hay regla para el rechazo.", plazo: "30 de noviembre · art. 178" },
+  { quien: "Ley de Presupuesto 2026", que: "Rige hasta el fin del año económico.", plazo: "31 de diciembre · art. 176" },
+  { quien: "Año económico 2027", que: "Empieza sin ley de presupuesto aprobada, salvo que antes se adopte una salida.", plazo: "1 de enero de 2027 · art. 180", hl: true },
 ];
 
 export function CalendarioPresupuesto2027() {
@@ -48,8 +50,8 @@ export function CalendarioPresupuesto2027() {
         id="fig-calendario-presupuesto-2027"
         n={1}
         kicker="El calendario"
-        title="La Sala respondió antes del segundo debate"
-        lead="Las filas marcadas son las dos fechas que definen el desenlace: la opinión de la Sala y el último día para el segundo debate."
+        title="Del primer debate al rechazo"
+        lead="Las filas marcadas son las tres fechas que definen la situación: la opinión de la Sala, el rechazo del 29 de noviembre y el inicio del año económico 2027."
       />
       <ol className="gc-flujo">
         <li className="gc-flujo-cab" aria-hidden="true">
@@ -68,7 +70,7 @@ export function CalendarioPresupuesto2027() {
         ))}
       </ol>
       <FigSource>
-        Constitución Política, art. 178; Reglamento de la Asamblea Legislativa, arts. 146, 204 y 205; Ley de la Jurisdicción Constitucional, arts. 96, 98, 100 y 101; trámite del expediente 25.754 en el SIL, consultado el 25 de noviembre de 2026; resoluciones de la Sala del 9 de noviembre y votos 2026-045630 (expediente 26-039748-0007-CO) y 2026-045631 (expediente 26-040155-0007-CO) del 20 de noviembre, según la prensa, porque su texto íntegro aún no está publicado.
+        Constitución Política, arts. 176, 178 y 180; Reglamento de la Asamblea Legislativa, arts. 146, 204 y 205; Ley de la Jurisdicción Constitucional, arts. 96, 98, 100 y 101; trámite del expediente 25.754 en el SIL, consultado el 29 de noviembre de 2026; votos 2026-045630 (expediente 26-039748-0007-CO) y 2026-045631 (expediente 26-040155-0007-CO) del 20 de noviembre, leídos en Nexus; la votación del 29 de noviembre, según la prensa, porque el SIL no la registraba al cierre.
       </FigSource>
     </figure>
   );
