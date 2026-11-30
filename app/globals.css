@@ -1456,6 +1456,130 @@ html {
   color: var(--fig-muted); margin-bottom: 2px;
 }
 
+/* Figura 1 del presupuesto 2027 · línea de tiempo por etapas (.gc-tl).
+   Fecha | riel con nodo | contenido. Hitos con nodo burdeos; pasos futuros
+   con riel y nodo punteados. Componente en components/article/PresupuestoSala2027.tsx. */
+.prose-article .gc-tl { --tl-fecha: 104px; --tl-riel: 30px; border-top: 1px solid var(--fig-rule); }
+.prose-article .gc-tl-etapa + .gc-tl-etapa { margin-top: 6px; }
+.prose-article .gc-tl-etapa-tit {
+  display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px;
+  margin-left: calc(var(--tl-fecha) + var(--tl-riel)); padding: 22px 0 8px;
+  border-bottom: 1px solid var(--fig-rule-soft);
+  font-size: 10.5px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--color-cream);
+}
+.prose-article .gc-tl-etapa-tit { position: relative; }
+.prose-article .gc-tl-etapa + .gc-tl-etapa .gc-tl-etapa-tit::before {
+  content: ""; position: absolute; top: -6px; bottom: -1px; left: calc(var(--tl-riel) / -2); width: 1px;
+  transform: translateX(-0.5px); background: var(--fig-rule);
+}
+.prose-article .gc-tl-etapa--futuro .gc-tl-etapa-tit::before {
+  background: repeating-linear-gradient(to bottom, var(--fig-rule) 0 4px, transparent 4px 9px) !important;
+}
+.prose-article .gc-tl-etapa-rango { font-weight: 500; letter-spacing: 0.04em; text-transform: none; font-size: 12px; color: var(--fig-muted); }
+.prose-article .gc-tl-paso {
+  display: grid; grid-template-columns: var(--tl-fecha) var(--tl-riel) minmax(0, 1fr); align-items: stretch;
+}
+.prose-article .gc-tl-fecha { padding: 18px 14px 18px 0; text-align: right; }
+.prose-article .gc-tl-dia {
+  display: block; font-family: var(--font-display); font-size: 28px; font-weight: 300; line-height: 1;
+  letter-spacing: -0.03em; color: var(--color-cream); font-variant-numeric: tabular-nums;
+}
+.prose-article .gc-tl-mes {
+  display: block; margin-top: 6px; font-size: 10.5px; font-weight: 600; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--fig-muted); white-space: nowrap;
+}
+.prose-article .gc-tl-riel { position: relative; }
+.prose-article .gc-tl-riel::before {
+  content: ""; position: absolute; left: 50%; top: 0; bottom: 0; width: 1px; transform: translateX(-0.5px);
+  background: var(--fig-rule);
+}
+.prose-article .gc-tl-nodo {
+  position: absolute; left: 50%; top: 25px; width: 9px; height: 9px; border-radius: 50%;
+  transform: translateX(-50%); background: var(--fig-muted); box-shadow: 0 0 0 4px var(--color-surface);
+}
+.prose-article .gc-tl-cuerpo { padding: 18px 0 18px 6px; border-bottom: 1px solid var(--fig-rule-soft); }
+.prose-article .gc-tl-pasos > .gc-tl-paso:last-child .gc-tl-cuerpo { border-bottom: 0; }
+.prose-article .gc-tl-quien {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+  color: color-mix(in oklab, var(--color-cream) 82%, transparent);
+}
+.prose-article .gc-tl-que { margin-top: 6px; font-size: 14.5px; line-height: 1.6; color: var(--fig-text); max-width: 60ch; }
+.prose-article .gc-tl-norma { margin-top: 6px; font-size: 12px; line-height: 1.5; color: var(--fig-muted); }
+.prose-article .gc-tl-tag {
+  display: inline-block; margin-left: 10px; padding: 2px 8px; border: 1px solid var(--fig-rule); border-radius: 999px;
+  font-size: 9.5px; font-weight: 600; letter-spacing: 0.12em; color: var(--fig-muted); vertical-align: 1px;
+}
+/* Hitos */
+.prose-article .gc-tl-paso.is-hito .gc-tl-nodo { width: 13px; height: 13px; top: 23px; background: var(--color-burgundy-light); }
+.dark .prose-article .gc-tl-paso.is-hito .gc-tl-nodo { background: #A8365F; }
+.prose-article .gc-tl-paso.is-hito .gc-tl-dia { font-weight: 400; color: var(--fig-accent); }
+.prose-article .gc-tl-paso.is-hito .gc-tl-cuerpo { background: var(--fig-hl-bg); padding-left: 16px; padding-right: 16px; }
+.prose-article .gc-tl-paso.is-hito .gc-tl-quien { color: var(--fig-accent); }
+/* Lo que todavía no ocurre */
+.prose-article .gc-tl-paso.is-futuro .gc-tl-riel::before {
+  background: repeating-linear-gradient(to bottom, var(--fig-rule) 0 4px, transparent 4px 9px);
+}
+.prose-article .gc-tl-paso.is-futuro .gc-tl-nodo { background: var(--color-surface); box-shadow: 0 0 0 4px var(--color-surface), inset 0 0 0 1.5px var(--fig-muted); }
+.prose-article .gc-tl-paso.is-futuro.is-hito .gc-tl-nodo { box-shadow: 0 0 0 4px var(--color-surface), inset 0 0 0 2px var(--color-burgundy-light); }
+.dark .prose-article .gc-tl-paso.is-futuro.is-hito .gc-tl-nodo { box-shadow: 0 0 0 4px var(--color-surface), inset 0 0 0 2px #A8365F; }
+.prose-article .gc-tl-paso.is-futuro:not(.is-hito) .gc-tl-dia { color: var(--fig-muted); }
+@media (max-width: 640px) {
+  .prose-article .gc-tl { --tl-fecha: 58px; --tl-riel: 24px; }
+  .prose-article .gc-tl-fecha { padding-right: 8px; }
+  .prose-article .gc-tl-dia { font-size: 22px; }
+  .prose-article .gc-tl-mes { font-size: 9.5px; letter-spacing: 0.08em; white-space: normal; }
+  .prose-article .gc-tl-paso.is-hito .gc-tl-cuerpo { padding-left: 12px; padding-right: 12px; }
+  .prose-article .gc-tl-tag { margin: 6px 0 0; display: table; }
+}
+
+/* Eje a escala sobre la línea de tiempo (.gc-tl-eje) */
+.prose-article .gc-tl-eje { margin: 6px 0 26px; padding: 0 4px; }
+.prose-article .gc-tl-eje-area { position: relative; height: 150px; }
+.prose-article .gc-tl-eje-linea { position: absolute; left: 0; right: 0; top: 66px; height: 2px; background: var(--fig-rule); }
+.prose-article .gc-tl-eje-futuro {
+  position: absolute; top: 0; height: 2px;
+  background: repeating-linear-gradient(to right, var(--fig-muted) 0 4px, transparent 4px 8px);
+}
+.prose-article .gc-tl-eje-mes { position: absolute; top: -6px; width: 1px; height: 14px; background: var(--fig-rule); }
+.prose-article .gc-tl-eje-mes i {
+  position: absolute; top: 22px; left: 0; transform: translateX(-50%); font-style: normal; white-space: nowrap;
+  font-size: 10.5px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--fig-muted);
+}
+.prose-article .gc-tl-eje-mes:first-child i { transform: none; }
+.prose-article .gc-tl-eje-punto {
+  position: absolute; top: 50%; width: 7px; height: 7px; border-radius: 50%; transform: translate(-50%, -50%);
+  background: var(--fig-muted); box-shadow: 0 0 0 3px var(--color-surface);
+}
+.prose-article .gc-tl-eje-punto.is-hito { width: 13px; height: 13px; background: var(--color-burgundy-light); }
+.dark .prose-article .gc-tl-eje-punto.is-hito { background: #A8365F; }
+.prose-article .gc-tl-eje-punto.is-hito.is-futuro {
+  background: var(--color-surface); box-shadow: 0 0 0 3px var(--color-surface), inset 0 0 0 2px var(--color-burgundy-light);
+}
+.dark .prose-article .gc-tl-eje-punto.is-hito.is-futuro { box-shadow: 0 0 0 3px var(--color-surface), inset 0 0 0 2px #A8365F; }
+.prose-article .gc-tl-eje-hito {
+  position: absolute; top: 6px; padding: 0 0 26px 10px; border-left: 1px solid var(--fig-accent);
+  font-size: 12.5px; line-height: 1.35; color: var(--fig-text); white-space: nowrap;
+}
+.prose-article .gc-tl-eje-hito b {
+  display: block; font-family: var(--font-display); font-size: 15px; font-weight: 600; letter-spacing: -0.01em; color: var(--fig-accent);
+}
+.prose-article .gc-tl-eje-hito--izq { transform: translateX(-100%); border-left: 0; border-right: 1px solid var(--fig-accent); padding: 0 10px 26px 0; text-align: right; }
+.prose-article .gc-tl-eje-hito--abajo { top: 72px; padding-top: 18px; padding-bottom: 0; }
+.prose-article .gc-tl-eje-tramo {
+  position: absolute; top: 112px; height: 3px; border-radius: 2px; background: color-mix(in oklab, var(--color-cream) 22%, transparent);
+}
+.prose-article .gc-tl-eje-tramo i {
+  position: absolute; top: 9px; left: 0; font-style: normal; white-space: nowrap; font-size: 11.5px; color: var(--fig-muted);
+}
+@media (max-width: 640px) {
+  .prose-article .gc-tl-eje-area { height: 196px; }
+  .prose-article .gc-tl-eje-hito--abajo { padding-top: 76px; }
+  .prose-article .gc-tl-eje-hito { font-size: 11px; }
+  .prose-article .gc-tl-eje-hito b { font-size: 13px; }
+  .prose-article .gc-tl-eje-tramo i { font-size: 10px; }
+  .prose-article .gc-tl-eje-tramo:nth-of-type(2) i { left: auto; right: 0; }
+}
+
 /* Figura 3 · cronograma del plazo */
 .prose-article .gc-crono { border-top: 1px solid var(--fig-rule); }
 .prose-article .gc-crono-fila {
