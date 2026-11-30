@@ -1,4 +1,4 @@
-import { NEXUS, type FuentesDeGuia } from "./tipos";
+import { NEXUS, PGR, type FuentesDeGuia } from "./tipos";
 
 const SINALEVI = (p1: number, p2: number) =>
   `https://sinalevi.go.cr/ResultadosNormativa/Informacion?param1=${p1}&param2=${p2}&param3=1`;
@@ -18,7 +18,7 @@ export const fuentes: FuentesDeGuia = {
     { numero: "Voto 2024-035952", organo: SC, fecha: "29-11-2024", tema: "Artículo 167", criterio: "Descarta que un proyecto requiriera la consulta a la Corte; la nota de dos magistrados recuerda que la Sala ha estado dividida sobre el alcance de «organización o funcionamiento» del Poder Judicial.", href: NEXUS("sen-1-0007-1282577") },
     { numero: "Voto 2019-024746", organo: SC, fecha: "12-12-2019", tema: "Presupuesto 2020", criterio: "Consulta evacuada con la ley ya aprobada: el presupuesto 2020 era inconstitucional por no respetar el porcentaje para la educación pública y los fondos del PANI.", href: GLOBALEX(848197) },
     { numero: "Voto 2016-018351", organo: SC, fecha: "14-12-2016", tema: "Presupuesto 2017", criterio: "Declara inconstitucionales, por atípicas, normas de ejecución del presupuesto 2017 y la reducción de fondos legalmente asignados al PANI.", href: GLOBALEX(744073) },
-    { numero: "Voto 2015-018537", organo: SC, fecha: "25-11-2015", tema: "Presupuesto 2015", criterio: "Declara con lugar las acciones contra la Ley de Presupuesto 2015 por vicios esenciales de la Presidencia de la Asamblea, que dio el proyecto por aprobado en primer debate pese a la votación negativa y antes del plazo reglamentario; reitera el deber de aprobación ineludible y que no cabe prorrogar el presupuesto anterior, y dimensiona los efectos para que la ley rija hasta el fin del año «a fin de evitar una parálisis del Estado». Nota de la magistrada Hernández López sobre el vacío constitucional ante un rechazo expreso.", href: GLOBALEX(657504) },
+    { numero: "Voto 2015-018537", organo: SC, fecha: "25-11-2015", tema: "Presupuesto 2015", criterio: "Declara con lugar las acciones contra la Ley de Presupuesto 2015 por vicios esenciales de la Presidencia de la Asamblea, que dio el proyecto por aprobado en primer debate pese a la votación negativa y antes del plazo reglamentario; reitera el deber de aprobación ineludible y que no cabe prorrogar el presupuesto anterior, y dimensiona los efectos para que la ley rija hasta el fin del año «a fin de evitar una parálisis del Estado». Nota de la magistrada Hernández López sobre el vacío constitucional ante un rechazo expreso.", href: NEXUS("sen-1-0007-654521") },
     { numero: "Voto 2015-001240", organo: SC, fecha: "28-01-2015", tema: "Presupuesto 2015", criterio: "La consulta no impide la aprobación definitiva, la sanción ni la publicación del presupuesto; si la ley ya está vigente, los vicios de procedimiento que se constaten no afectan su vigencia. Recoge que la Constituyente descartó prorrogar el presupuesto anterior.", href: GLOBALEX(620029) },
     { numero: "Voto 2006-014895", organo: SC, fecha: "10-10-2006", tema: "Presupuesto 2007", criterio: "La consulta sobre el presupuesto puede presentarse antes del primer debate, pero no antes de que el proyecto esté dictaminado.", href: GLOBALEX(194756) },
     { numero: "Voto 2005-006854", organo: SC, fecha: "01-06-2005", tema: "Normas atípicas", criterio: "Reitera que la ley de presupuesto no puede contener normas de carácter general ajenas a la materia presupuestaria.", href: GLOBALEX(171463) },
@@ -36,14 +36,15 @@ export const fuentes: FuentesDeGuia = {
     {
       titulo: "Procuraduría General de la República",
       items: [
-        { titulo: "Opinión jurídica OJ-163-2014, del 19 de noviembre de 2014", detalle: "No vinculante, a pedido de un diputado: la Asamblea debe aprobar el presupuesto antes del 30 de noviembre sin posibilidad de improbarlo; una votación negativa violaría la Constitución con posibilidad real de parálisis del Estado; la Constitución no previó solución y cualquiera se fundaría en el principio de necesidad, como tener por ley el texto del primer debate o dejar que siga rigiendo el presupuesto vigente" },
+        { titulo: "Opinión jurídica OJ-163-2014, del 19 de noviembre de 2014", detalle: "No vinculante, a pedido de un diputado: la Asamblea debe aprobar el presupuesto antes del 30 de noviembre sin posibilidad de improbarlo; una votación negativa violaría la Constitución con posibilidad real de parálisis del Estado; la Constitución no previó solución y cualquiera se fundaría en el principio de necesidad, como tener por ley el texto del primer debate o dejar que siga rigiendo el presupuesto vigente", href: PGR(18564) },
       ],
     },
     {
-      titulo: "Antecedentes y doctrina",
+      titulo: "Antecedentes: Asamblea Nacional Constituyente de 1949",
       items: [
-        { titulo: "Asamblea Nacional Constituyente de 1949, acta n.º 163", detalle: "Sesión del 7 de octubre de 1949: se desechan la moción Social Demócrata, la del diputado Arroyo y la segunda parte de la del diputado Chacón Jinesta, y se aprueba el texto del actual art. 178" },
-        { titulo: "Eduardo Sancho G., «La consulta en la jurisdicción constitucional»", detalle: "Revista Judicial n.º 52, diciembre de 1990: el proyecto con plazo se vota sin el criterio de la Sala para que la competencia no se extinga por el tiempo" },
+        { titulo: "Asamblea Nacional Constituyente de 1949, acta n.º 162", detalle: "Sesión del 6 de octubre de 1949 (Tomo III, pág. 390): mociones de las fracciones Social Demócrata y Constitucional sobre el presupuesto; texto del artículo tercero de la moción Social Demócrata", href: "https://sinalevi.go.cr/ImagenesSINALEVI/DocsParaInternet/ActasConst/ActasConstituyente1949TomoIII.pdf#page=390" },
+        { titulo: "Asamblea Nacional Constituyente de 1949, acta n.º 163", detalle: "Sesión del 7 de octubre de 1949 (Tomo III, pág. 406): debate del plazo del presupuesto; se desechan la moción Social Demócrata, la del diputado Arroyo y la segunda parte de la del diputado Chacón Jinesta, y se aprueba el texto del actual art. 178", href: "https://sinalevi.go.cr/ImagenesSINALEVI/DocsParaInternet/ActasConst/ActasConstituyente1949TomoIII.pdf#page=406" },
+        { titulo: "Asamblea Nacional Constituyente de 1949, acta n.º 182", detalle: "Sesión del 4 de noviembre de 1949 (Tomo III, pág. 600): texto final del art. 178 y transitorio para el presupuesto de 1950", href: "https://sinalevi.go.cr/ImagenesSINALEVI/DocsParaInternet/ActasConst/ActasConstituyente1949TomoIII.pdf#page=600" },
       ],
     },
     {
@@ -69,5 +70,5 @@ export const fuentes: FuentesDeGuia = {
       ],
     },
   ],
-  pie: "Actualizada el 30-11-2026 con el rechazo del proyecto en segundo debate el 29 de noviembre, tomado de la prensa citada porque el SIL no registraba la votación ni la Asamblea había publicado el acta al cierre; el SIL se consultó el 29-11-2026. Los votos 2026-045630 y 2026-045631 se leyeron íntegros en Nexus. Constitución (arts. 116, 118, 125, 176, 178 y 180) y Reglamento de la Asamblea (arts. 146, 155 y 205) cotejados en la base local de normativa (textos de SINALEVI y compilación de Globalex); voto 2015-018537 y opinión jurídica OJ-163-2014 leídos íntegros. Los demás votos de la Sala se leyeron en Nexus y Globalex, y el acta 163 de la Constituyente y el artículo de Sancho en las bases locales de antecedentes y doctrina."
+  pie: "Actualizada el 30-11-2026 con el rechazo del proyecto en segundo debate el 29 de noviembre, tomado de la prensa citada porque el SIL no registraba la votación ni la Asamblea había publicado el acta al cierre; el SIL se consultó el 29-11-2026. Los votos 2026-045630 y 2026-045631 se leyeron íntegros en Nexus. Constitución (arts. 116, 118, 125, 176, 178 y 180) y Reglamento de la Asamblea (arts. 146, 155 y 205) cotejados en la base local de normativa (textos de SINALEVI y compilación de Globalex); voto 2015-018537 y opinión jurídica OJ-163-2014 leídos íntegros. Los demás votos de la Sala se leyeron en Nexus y Globalex. Las actas 162, 163 y 182 de la Constituyente se leyeron íntegras en la base local de antecedentes y se enlazan a su página en el Tomo III que publica SINALEVI."
 };
