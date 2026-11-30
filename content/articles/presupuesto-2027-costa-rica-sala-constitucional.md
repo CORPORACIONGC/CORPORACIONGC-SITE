@@ -64,7 +64,7 @@ La Procuraduría General de la República estudió el caso del rechazo en noviem
 
 ## De dónde viene el silencio de la Constitución
 
-El silencio del artículo 178 fue una decisión de la Asamblea Nacional Constituyente. El debate está en las actas 162 y 163, del 6 y el 7 de octubre de 1949, y el texto final en el acta 182, del 4 de noviembre, todas en el [Tomo III de las actas](https://sinalevi.go.cr/ImagenesSINALEVI/DocsParaInternet/ActasConst/ActasConstituyente1949TomoIII.pdf#page=406), que publica el Sistema Costarricense de Información Jurídica. La sección distingue lo que dicen las actas, leídas directamente en ese tomo, de la lectura que hacemos de ellas, que va aparte al final.
+El silencio del artículo 178 fue una decisión de la Asamblea Nacional Constituyente. El debate está en las actas 162 y 163, del 6 y el 7 de octubre de 1949, y el texto final en el acta 182, del 4 de noviembre, todas en el [Tomo III de las actas](https://sinalevi.go.cr/ImagenesSINALEVI/DocsParaInternet/ActasConst/ActasConstituyente1949TomoIII.pdf#page=406), que publica el Sistema Costarricense de Información Jurídica. La sección distingue lo que dicen las actas, leídas directamente en ese tomo, de la lectura del autor, que va aparte al final.
 
 ### Lo que dicen las actas
 
@@ -78,7 +78,7 @@ Desechada esa fórmula, el diputado Arroyo propuso otra salida: si el 30 de novi
 
 La última propuesta, volver al presupuesto anterior, vino de Chacón Jinesta, que propuso un texto en dos partes: la primera fijaba los plazos, y la segunda disponía que, si no se cumplían, *«entrará en vigencia nuevamente el Presupuesto anterior, sin prejuicio de las responsabilidades en que incurran los organismos o funcionarios culpables»*. Ortiz Martín objetó la segunda: *«La última parte de ninguna manera, porque allí se establece una corruptela.»* También objetó la fecha, porque la moción decía 31 de diciembre y para entonces la Asamblea ya habría cerrado sus sesiones ordinarias. Se votó por partes: **la primera fue aprobada y la segunda desechada**, y el texto aprobado quedó con el 30 de noviembre. Con algunos ajustes de redacción, es el artículo 178 actual, que el [acta 182](https://sinalevi.go.cr/ImagenesSINALEVI/DocsParaInternet/ActasConst/ActasConstituyente1949TomoIII.pdf#page=600) recoge el 4 de noviembre de 1949 junto con un transitorio que eximía del plazo el presupuesto de 1950.
 
-### Nuestra lectura de las actas
+### Lectura del autor
 
 Las actas muestran que los constituyentes conocían el riesgo de quedarse sin presupuesto y rechazaron, una por una, las tres reglas que lo habrían evitado: tener por ley el proyecto en debate, convocar a la Asamblea hasta que aprobara y volver a aplicar el presupuesto anterior. Prefirieron un plazo sin consecuencia y la censura de la opinión pública. Casi todo el debate pensaba en que el Ejecutivo o la Asamblea **no cumplieran a tiempo**; la intervención de Fournier es la que más se acerca a una Asamblea que usa el presupuesto **para enfrentarse al Ejecutivo**, y aun así ninguna de las mociones previó un rechazo expreso. Esa misma distinción es la que hizo la magistrada Hernández López en 2015, como se ve en la sección siguiente.
 
