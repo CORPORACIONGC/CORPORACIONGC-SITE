@@ -9,7 +9,7 @@ type: "article"
 author: "Lic. Khevin Alberto Sánchez Zamora"
 authorVisible: true
 institution: "Corporación GC"
-publicationType: "guia"
+publicationType: "articulo"
 seoTitle: "Presupuesto 2027 rechazado: qué pasa ahora en Costa Rica"
 seoDescription: "Según la prensa, la Asamblea rechazó el presupuesto 2027 el 29-11. Qué dicen la Constitución, la PGR y la Sala, el caso de 2014 y qué pasa el 1 de enero."
 cta:
@@ -34,7 +34,7 @@ faq:
     answer: "En lo que toca al trámite. El artículo 101 de la Ley de la Jurisdicción Constitucional dispone que el dictamen es vinculante cuando establece la existencia de trámites inconstitucionales. Los vicios que la Sala encontró en el presupuesto 2027 eran de procedimiento, de modo que obligaban a la Asamblea a corregirlos."
 ---
 
-Según la prensa, el domingo 29 de noviembre de 2026 el Plenario de la Asamblea Legislativa **rechazó en segundo debate el proyecto de presupuesto nacional 2027** (expediente 25.754), por 38 votos contra 15. Al cierre de esta actualización el Sistema de Información Legislativa no registraba la votación ni la Asamblea había publicado el acta, así que los hechos del 29 de noviembre se toman aquí de la prensa citada en las fuentes. La Constitución exige que la ley esté definitivamente aprobada antes del 30 de noviembre y **no dice qué pasa si la Asamblea la rechaza**. La Ley de Presupuesto 2026 rige hasta el 31 de diciembre. Esta guía explica qué dice el derecho sobre un presupuesto rechazado, el precedente de 2014, las salidas que se han discutido, qué implica llegar al 1 de enero sin ley y qué había resuelto la Sala Constitucional antes de la votación. Deja de lado el debate político sobre el contenido del presupuesto. Describe la situación al 30 de noviembre de 2026 y se actualizará cuando haya una fuente oficial o una decisión sobre el camino a seguir.
+Según la prensa, el domingo 29 de noviembre de 2026 el Plenario de la Asamblea Legislativa **rechazó en segundo debate el proyecto de presupuesto nacional 2027** (expediente 25.754), por 38 votos contra 15. Al cierre de esta actualización el Sistema de Información Legislativa no registraba la votación ni la Asamblea había publicado el acta, así que los hechos del 29 de noviembre se toman aquí de la prensa citada en las fuentes. La Constitución exige que la ley esté definitivamente aprobada antes del 30 de noviembre y **no dice qué pasa si la Asamblea la rechaza**. La Ley de Presupuesto 2026 rige hasta el 31 de diciembre. Este artículo explica qué dice el derecho sobre un presupuesto rechazado, el precedente de 2014, las salidas que se han discutido, qué implica llegar al 1 de enero sin ley y qué había resuelto la Sala Constitucional antes de la votación. Deja de lado el debate político sobre el contenido del presupuesto. Describe la situación al 30 de noviembre de 2026 y se actualizará cuando haya una fuente oficial o una decisión sobre el camino a seguir.
 
 ## Qué pasó el 29 de noviembre
 
@@ -76,7 +76,7 @@ La diferencia con 2026 es grande. En 2014 el rechazo ocurrió en primer debate, 
 
 ## Las salidas que se han discutido
 
-Ninguna de las salidas que siguen tiene una regla expresa en la Constitución o en el Reglamento, y por eso la Procuraduría advirtió en 2014 que cualquiera se fundaría en el principio de necesidad. Esta guía las recoge sin anticipar cuál se adoptará.
+Ninguna de las salidas que siguen tiene una regla expresa en la Constitución o en el Reglamento, y por eso la Procuraduría advirtió en 2014 que cualquiera se fundaría en el principio de necesidad. Este artículo las recoge sin anticipar cuál se adoptará.
 
 La primera es **tener por ley un texto ya votado**. La Procuraduría mencionó en 2014, entre las soluciones posibles, «considerar como Ley el texto aprobado en Primer Debate», y en el voto 2015-001240 la Sala dijo que, «llegado el plazo fatal de aprobación que estatuye el Reglamento de la Asamblea Legislativa, se tendrá por aprobado el texto que se encuentre en discusión en ese momento». Esa frase se refería al plazo del primer debate, el único con aprobación automática. Algunos medios informaron el 29 de noviembre que regiría el texto base presentado el 1 de setiembre, sin indicar en qué norma o decisión se funda esa lectura.
 

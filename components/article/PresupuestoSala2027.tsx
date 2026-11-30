@@ -1,4 +1,4 @@
-/* Figuras de la guía sobre el presupuesto 2027 y la consulta a la Sala
+/* Figuras del artículo sobre el presupuesto 2027 y la consulta a la Sala
    Constitucional. Mismo lenguaje editorial que las demás guías (.gc-fig de
    app/globals.css). Fechas cotejadas el 19-11-2026 y actualizadas el 30-11-2026: trámite del expediente
    legislativo 25.754 según el SIL y la prensa; plazos según la Constitución
