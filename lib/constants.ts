@@ -696,12 +696,12 @@ export const TESIS_SIBDI = {
 } as const;
 
 /* Incorporación al Colegio de Abogados y Abogadas: acta ordinaria 45-2025 de la
-   Junta Directiva (11-11-2025), acuerdo 2025-45-018, págs. 14-15, que aprueba la
+   Junta Directiva (11-11-2025), acuerdo 2025-45-018, págs. 13-15, que aprueba la
    incorporación del 27-11-2025 e incluye a «Sánchez Zamora Khevin, Universidad de
    Costa Rica». El certificado del III promedio del Examen de Excelencia Académica
    (incorporación de noviembre de 2025) se sirve sin metadatos. Pedido del 30-11-2026. */
 export const COLEGIO_ABOGADOS = {
-  actaIncorporacion: "https://abogados.or.cr/uploads/CMS/actas/documentos/actas2025/ACTA_N_45-25.pdf#page=14",
+  actaIncorporacion: "https://abogados.or.cr/uploads/CMS/actas/documentos/actas2025/ACTA_N_45-25.pdf#page=13",
   certificadoTercerPromedio: "/images/reconocimientos/certificado-tercer-promedio-excelencia-academica-2025.jpg",
 } as const;
 
