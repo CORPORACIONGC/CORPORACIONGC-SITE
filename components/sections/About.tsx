@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { RelatoPerfil, RankingUcr, enlaceRelato as enlace } from "@/components/sections/RelatoPerfil";
-import { CONFERENCES, TESIS_SIBDI } from "@/lib/constants";
+import { COLEGIO_ABOGADOS, CONFERENCES, TESIS_SIBDI } from "@/lib/constants";
 
 /* Perfil de Khevin Sánchez en prosa (D-06, 25-11-2026), en tercera persona
    (indicación del 25-11). Sustituye las tarjetas de áreas con icono, los recuadros de
@@ -107,7 +107,15 @@ export function About() {
             <p>
               Es licenciado en Derecho, con mención en Derecho Tributario, por la Universidad de
               Costa Rica, <RankingUcr />. En la II convocatoria de 2025 del Examen de Excelencia Académica del
-              Colegio de Abogados y Abogadas de Costa Rica obtuvo el tercer mejor promedio. La
+              Colegio de Abogados y Abogadas de Costa Rica obtuvo el{" "}
+              <a href={COLEGIO_ABOGADOS.certificadoTercerPromedio} target="_blank" rel="noopener noreferrer" className={enlace}>
+                tercer mejor promedio
+              </a>{" "}
+              y se incorporó al Colegio el 27 de noviembre de 2025, según el{" "}
+              <a href={COLEGIO_ABOGADOS.actaIncorporacion} target="_blank" rel="noopener noreferrer" className={enlace}>
+                acuerdo 2025-45-018 de su Junta Directiva
+              </a>
+              . La
               Comisión del Programa de Posgrado en Derecho de la UCR lo admitió en la Maestría
               Profesional en Derecho Público (sesión 144-2026), que empieza en el I semestre de
               2027. Cursa además el bachillerato en Historia en la misma universidad, como
