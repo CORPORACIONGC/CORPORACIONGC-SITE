@@ -90,7 +90,11 @@ export function About() {
                   <em>Administración Pública aumentada: inteligencia artificial en la contratación estatal costarricense</em>
                 </Link>{" "}
                 en la <em>Revista Estudiantil Hermenéutica</em> de la Facultad de Derecho de la UCR
-                (ed. XXVI, 2025, pp. 75-144).
+                (ed. XXVI, 2025, pp. 75-144). Como estudiante publicó en el <em>Semanario Universidad</em>{" "}
+                <Link href="/articulos/apuntes-autonomia-universitaria-ley-marco-empleo-publico" className={enlace}>
+                  <em>Apuntes sobre la autonomía universitaria y el Proyecto de Ley Marco de Empleo Público</em>
+                </Link>{" "}
+                (10 de marzo de 2021), sobre el origen de esa garantía en la Constituyente de 1949.
               </p>
               <p>
                 Ha expuesto estos temas como panelista en el Global Summit de Legal Hackers. En San
